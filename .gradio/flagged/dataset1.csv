@@ -1,0 +1,3 @@
+Natural Language Request,Windows Command,timestamp
+מצא את כל הקבצים שגדולים מ־100MB בכונן D,CLARIFY_REQUEST,2026-05-31 15:22:11.383120
+צור קובץ בשם report.txt רק אם הוא עדיין לא קיים,CLARIFY_REQUEST,2026-05-31 15:22:31.567530
